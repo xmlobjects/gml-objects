@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Fixed references of properties being changed when resolving them, for example from `other.gml#id` to `#id`.
+
 ## [3.0.1] - 2026-12-27
 
 ### Changed

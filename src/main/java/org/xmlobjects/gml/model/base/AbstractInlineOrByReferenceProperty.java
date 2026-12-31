@@ -85,7 +85,7 @@ public abstract class AbstractInlineOrByReferenceProperty<T extends Child> exten
     @Override
     public void setReferencedObjectIfValid(Child object, boolean updateReference) {
         if (object == null || getTargetType().isInstance(object)) {
-            setReferencedObject(getTargetType().cast(object));
+            setReferencedObject(getTargetType().cast(object), updateReference);
         }
     }
 
