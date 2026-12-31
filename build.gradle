@@ -9,7 +9,7 @@ plugins {
 }
 
 group = 'org.xmlobjects.gml'
-version = '3.0.1'
+version = '3.0.2-SNAPSHOT'
 description = 'A Java mapping for the OGC Geography Markup Language (GML)'
 ext.date = new Date()
 
